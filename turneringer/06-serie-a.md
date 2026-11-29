@@ -1,12 +1,6 @@
 ---
 title: Serie A
-description: ''
 permalink: '/turneringer/serie-a/'
-layout: default.njk
-showParent: true
-eleventyNavigation:
-  key: Serie A
-  parent: Turneringer
 ---
 
 Åpen for alle nivå. Dette er vår mest sosiale turnering. Du trenger ingen makker til denne turneringen, så det er like fint å komme alene på jakt etter nye venner, som med vennegjengen. For hver kamp får du spille med en ny person som trekkes tilfeldig blant de påmeldte! 

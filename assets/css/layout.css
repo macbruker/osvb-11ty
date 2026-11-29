@@ -190,7 +190,7 @@
 
 .panel {
     position: relative;
-    padding-block: 0.5lh;
+    padding-block: 0.375lh;
     line-height: 1.5;
     border-block-start: 1px solid hsl(from var(--base-dark) H S L / 20%);
     display: grid;
@@ -225,7 +225,7 @@
             inset: 0;
         }
     }
-    p {
+    & > p {
         margin-block: 0;
         font-size: 90%;
     }
