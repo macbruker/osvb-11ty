@@ -208,10 +208,14 @@ table {
 
 details {
     display: grid;
-    padding-inline-start: 28px;
+    padding-inline-start: 2rem;
+
+    &:first-of-type {
+        margin-block-start: 0.5lh;
+    }
 
     &[open] summary {
-        margin-block-end: 12px;
+        margin-block-end: 0.125lh;
 
         &:before {
             rotate: -180deg;
@@ -221,10 +225,9 @@ details {
   
 summary {
     appearance: none;
-    padding-block: 0.25lh;
     font-weight: 700;
     cursor: pointer;
-    margin-inline-start: -28px;
+    margin-inline-start: -2.375rem;
     display: inline-flex;
     gap: 0.5ch;
 
@@ -247,8 +250,8 @@ summary {
         place-self: baseline;
         translate: 0 0.875ch;
         transition: rotate 150ms;
-        inline-size: 18px;
-        block-size: 18px;
+        inline-size: 2rem;
+        block-size: 1rem;
     }
 }
 
@@ -446,7 +449,7 @@ summary {
 
 .panel {
     position: relative;
-    padding-block: 0.5lh;
+    padding-block: 0.375lh;
     line-height: 1.5;
     border-block-start: 1px solid hsl(from var(--base-dark) H S L / 20%);
     display: grid;
@@ -481,7 +484,7 @@ summary {
             inset: 0;
         }
     }
-    p {
+    & > p {
         margin-block: 0;
         font-size: 90%;
     }
