@@ -38,11 +38,11 @@ Finn en turnering i [kalenderen vår](/kalender) og meld deg på!
 Påmeldingen åpner vanligvis noen dager før turneringen, og det er førstemann til mølla. 
 
 | Turnering         | Pris                      |
-| :-----------------| :------------------------ |
+| :---------------- | :------------------------ |
 | Challenger        | **kr. 200,-** per lag     |
 | King of the Court | **kr. 200,-** per lag     |
 | King & Queen      | **kr. 100,-** per spiller |
-| Klubbturnering.   | **kr. 200,-** per lag     |
+| Klubbturnering    | **kr. 200,-** per lag     |
 | Mixturnering      | **kr. 200,-** per lag     |
 | Serie A           | **kr. 100,-** per spiller |
 
