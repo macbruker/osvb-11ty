@@ -132,7 +132,7 @@
     border-radius: 1em;
     box-shadow: 0 10px 40px 10px hsl(from var(--base-dark) H S L / 20%);
 
-    @media (width > 640px) {
+    @media (width > 800px) {
         border-radius: 0.5em;
         grid-column: container;
     }
