@@ -15,7 +15,7 @@ Treningstilbudet vårt er delt inn i tre målgrupper.
 {% for entry in subpages %}
   <li class="panel">
     <a href="{{ entry.url }}">{{ entry.title }}</a>
-    <span>{{ entry.excerpt }}</span>
+    <p>{{ entry.excerpt }}</p>
   </li>
 {% endfor %}
 </ul>
@@ -36,13 +36,15 @@ Alle MÅ være meldt inn i klubben og ha [betalt medlemskontingent i Spond](http
 Også i år er vi heldige og har fått med svært dyktige trenere. 
 
 ### Kristian Trydal 
-<!-- Kristian er hovedtrener. Med sin erfaring fra tidligere år er vi overbevist om at han vil gjøre en veldig god jobb i år igjen! Han kan kontaktes på tlf: 466 94 075 eller e-post til trydal.kf@gmail.com. -->
+Kristian er hovedtrener. Med sin erfaring fra tidligere år er vi overbevist om at han vil gjøre en veldig god jobb i år igjen! Han kan kontaktes på tlf: 466 94 075 eller e-post til trydal.kf@gmail.com.
 
 ### Bendik Huus
+… 
 
 ### Espen Sørum
+… 
 
 ### Vegard Høidalen
-
+… 
 
 

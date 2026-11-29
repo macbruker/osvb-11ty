@@ -4,23 +4,24 @@ layout: 'base.njk'
  
 {{ content | safe }}
 
-<div class="scroll-overflow">
-  <div class="scroll-container">
-    <div class="post-list">
-      <div class="edge-spacer"></div>
-      {% for sak in collections.sak | sort(false, false, "data.date") | reverse %}
-        <article class="post">
-          {# <img src="{{ sak.data.media }}" eleventy:widths="360" alt=""> #}
-          <a href="{{ sak.url }}">{{ sak.data.title }}</a>
-          <div class="emoji">{{ sak.data.emoji }}</div>
-          <div class="tags">
-            {% for tag in sak.data.tags | exclude('sak') %}
-            <span>#{{ tag }}</span>
-            {% endfor %}
-          </div>
-        </article>
-      {% endfor %}
-      <div class="edge-spacer"></div>
-    </div>
-  </div>
+
+<div class="placeholder">
+  <p>?</p>
+</div>
+
+<h2>Klubbnytt</h2>
+
+<div class="post-list">
+  {% for sak in collections.sak | sort(false, false, "data.date") | reverse %}
+    <article class="post">
+      {# <img src="{{ sak.data.media }}" eleventy:widths="360" alt=""> #}
+      <a href="{{ sak.url }}">{{ sak.data.title }}</a>
+      <div class="emoji">{{ sak.data.emoji }}</div>
+      <div class="tags">
+        {% for tag in sak.data.tags | exclude('sak') %}
+        <span>#{{ tag }}</span>
+        {% endfor %}
+      </div>
+    </article>
+  {% endfor %}
 </div>
