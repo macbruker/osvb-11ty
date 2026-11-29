@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://osvb.no" crossorigin="">
   
   <link rel="preload" href="/osvb-11ty/assets/roboto-condensed-normal.woff2" as="font" type="font/woff2" crossorigin="">
-  <link rel="preload" href="/osvb-11ty/assets/lora-normal.woff2" as="font" type="font/woff2" crossorigin="">
   <link rel="stylesheet" href="/osvb-11ty/assets/main.css">
   <link rel="shortcut icon" href="/osvb-11ty/assets/images/favicon.webp"> 
   <meta name="generator" content="Eleventy v3.1.8">
@@ -45,7 +44,7 @@
 
     </a>
   </div>
-  <button id="menu-button" aria-pressed="false">
+  <button class="menu-toggle" id="menu-button" aria-pressed="false">
     <span>Meny</span>
   </button>
   <nav class="menu">
@@ -72,7 +71,7 @@
       </li>
       
       <li>
-        <a href="/osvb-11ty/om-klubben/">Om klubben</a>
+        <a href="/osvb-11ty/klubbnytt/">Klubbnytt</a>
       </li>
       
     </ul>
@@ -84,51 +83,52 @@
            
 
 
-<div class="scroll-overflow">
-  <div class="scroll-container">
-    <div class="post-list">
-      <div class="edge-spacer"></div>
+
+<div class="placeholder">
+  <p>?</p>
+</div>
+
+<h2>Klubbnytt</h2>
+
+<div class="post-list">
+  
+    <article class="post">
       
-        <article class="post">
-          
-          <a class="post__title" href="/osvb-11ty/posts/2024-04-03-hovedtrener/">Vil du være hovedtrener sommeren 2024?</a>
-          <div class="post__emoji">🧑‍🏫</div>
-          <div class="tags">
-            
-            <span>#Oppdrag</span>
-            
-            <span>#Trening</span>
-            
-          </div>
-        </article>
+      <a href="/osvb-11ty/klubbnytt/saker/2024-04-03-hovedtrener/">Vil du være hovedtrener sommeren 2024?</a>
+      <div class="emoji">🧑‍🏫</div>
+      <div class="tags">
+        
+        <span>#Oppdrag</span>
+        
+        <span>#Trening</span>
+        
+      </div>
+    </article>
+  
+    <article class="post">
       
-        <article class="post">
-          
-          <a class="post__title" href="/osvb-11ty/posts/2024-03-02-arsmote/">Årsmøte 2024</a>
-          <div class="post__emoji">🧑‍⚖️</div>
-          <div class="tags">
-            
-            <span>#Klubbdrift</span>
-            
-          </div>
-        </article>
+      <a href="/osvb-11ty/klubbnytt/saker/2024-03-02-arsmote/">Årsmøte 2024</a>
+      <div class="emoji">🧑‍⚖️</div>
+      <div class="tags">
+        
+        <span>#klubbdrift</span>
+        
+      </div>
+    </article>
+  
+    <article class="post">
       
-        <article class="post">
-          
-          <a class="post__title" href="/osvb-11ty/posts/2024-03-01-varslepp/">Vårslepp 2024!</a>
-          <div class="post__emoji">🌱</div>
-          <div class="tags">
-            
-            <span>#Klubbtur</span>
-            
-            <span>#Sosialt</span>
-            
-          </div>
-        </article>
-      
-      <div class="edge-spacer"></div>
-    </div>
-  </div>
+      <a href="/osvb-11ty/klubbnytt/saker/2024-03-01-varslepp/">Vårslepp 2024!</a>
+      <div class="emoji">🌱</div>
+      <div class="tags">
+        
+        <span>#klubbtur</span>
+        
+        <span>#sosialt</span>
+        
+      </div>
+    </article>
+  
 </div>
 
         
@@ -168,7 +168,7 @@
       </a>
       <div>
         <p>© 2026 Oslo Sandvolleyballklubb</p>
-        <p>Org. nummer: <a href="#">982548217</a></p>
+        <p><a href="/osvb-11ty/om-klubben/">Om klubben</a></p>
       </div>
     </footer>
 

@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://osvb.no" crossorigin="">
   
   <link rel="preload" href="/osvb-11ty/assets/roboto-condensed-normal.woff2" as="font" type="font/woff2" crossorigin="">
-  <link rel="preload" href="/osvb-11ty/assets/lora-normal.woff2" as="font" type="font/woff2" crossorigin="">
   <link rel="stylesheet" href="/osvb-11ty/assets/main.css">
   <link rel="shortcut icon" href="/osvb-11ty/assets/images/favicon.webp"> 
   <meta name="generator" content="Eleventy v3.1.8">
@@ -45,7 +44,7 @@
 
     </a>
   </div>
-  <button id="menu-button" aria-pressed="false">
+  <button class="menu-toggle" id="menu-button" aria-pressed="false">
     <span>Meny</span>
   </button>
   <nav class="menu">
@@ -72,7 +71,7 @@
       </li>
       
       <li>
-        <a aria-current="page" href="/osvb-11ty/om-klubben/">Om klubben</a>
+        <a href="/osvb-11ty/klubbnytt/">Klubbnytt</a>
       </li>
       
     </ul>
@@ -93,7 +92,7 @@
   
 
   
-  <div class="thumbnail">
+  <div class="polaroid">
     <picture><source type="image/avif" srcset="/osvb-11ty/assets/images/Ym-kbjtOmO-360.avif 360w, /osvb-11ty/assets/images/Ym-kbjtOmO-640.avif 640w" sizes="auto"><source type="image/webp" srcset="/osvb-11ty/assets/images/Ym-kbjtOmO-360.webp 360w, /osvb-11ty/assets/images/Ym-kbjtOmO-640.webp 640w" sizes="auto"><img loading="lazy" decoding="async" src="/osvb-11ty/assets/images/Ym-kbjtOmO-360.jpeg" alt="" width="640" height="426" srcset="/osvb-11ty/assets/images/Ym-kbjtOmO-360.jpeg 360w, /osvb-11ty/assets/images/Ym-kbjtOmO-640.jpeg 640w" sizes="auto"></picture>
   </div>
   
@@ -116,13 +115,6 @@
 </ul>
 <h2>Vi ser etter flere som vil bidra</h2>
 <p>Hvor mange OSVB-ere trenger du for å organisere et stadig bedre tilbud til en stadig større klubb? Ikke vet vi, men vi vet at vi aldri kan få for mange flinke folk! Dette er <a href="#">noe av det du kan bidra med</a>.</p>
-<!-- <article class="teaser">
-  <div>
-    <h2><a href="#">Klubben søker fler som vil bidra</a></h2>
-    <p>Hvor mange OSVB-ere trenger du for å organisere et stadig bedre tilbud til en stadig større klubb? Ikke vet vi, men vi vet at vi aldri kan få for mange flinke folk!</p>
-  </div>
-  <img src="/assets/images/good-boy.webp" alt=""> 
-</article> -->
 <p>Ris, ros, spørsmål, gode og dårlige forslag kan rettes til <a href="#">post@osvb.no</a>. Vi kan også kontaktes på <a href="#">Facebook</a>.</p>
 
 
@@ -164,7 +156,7 @@
       </a>
       <div>
         <p>© 2026 Oslo Sandvolleyballklubb</p>
-        <p>Org. nummer: <a href="#">982548217</a></p>
+        <p><a href="/osvb-11ty/om-klubben/">Om klubben</a></p>
       </div>
     </footer>
 
