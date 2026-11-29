@@ -2,13 +2,13 @@
 title: 'Vil du være hovedtrener sommeren 2024?'
 date: '2024-04-03'
 emoji: '🧑‍🏫'
-media: '/assets/images/hovedtrener-2024.webp'
+media: '/_assets/images/hovedtrener-2024.webp'
 tags:
-  - Oppdrag
-  - Trening
+  - oppdrag
+  - trening
 ---
 
-Har du et brennende engasjement for sandvolleyball og lyst til å jobbe med det sommeren / sandvolleyballsesongen 2024?
+Har du et brennende engasjement for sandvolleyball og lyst til å jobbe med det sommeren/sandvolleyballsesongen 2024?
 
 ## Hvem er vår nye hovedtrener?
 OSVB søker hovedtrener til å ta ansvar for treninger, trenere og spillere på Voldsløkka i sommer. Vi søker deg som er engasjert og har en del erfaring med sandvolleyball, og har tid og lyst til å sørge for lykkelige medlemmer hos oss i OSVB. Det er en fordel om du er strukturert, kommuniserer godt og trives med å jobbe i team. Er det deg?
@@ -45,4 +45,4 @@ Du kan søke alene eller sammen med en annen. Vi avtaler og gjennomfører interv
 Vi håper å høre fra deg som er nysgjerrig på stillingen! Send oss også gjerne også en e-post om har spørsmål eller lurer på om stillingen kan være noe for deg.
 
 ## Søknadsfrist
-4\. Februar 2024
+4\. februar 2024

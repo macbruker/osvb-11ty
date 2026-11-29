@@ -1,7 +1,7 @@
 ---
 title: Om klubben
 description: 'Oslo Sandvolleyballklubb organiserer turneringer og treninger for nybegynnere, etablerte og proffe spillere som vil ha et morsomt og sosialt forhold til sandvolleyball.'
-media: '/assets/images/wilson.webp'
+media: '/_assets/images/wilson.webp'
 permalink: '/om-klubben/'
 layout: default.njk
 ---

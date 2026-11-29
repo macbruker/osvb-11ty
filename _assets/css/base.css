@@ -14,17 +14,9 @@
     --edge-neg: clamp(-8rem, 1.3333rem - 11.6667vi, -1rem);
 
     --container:42rem;
-
-    --text--2: clamp(0.8rem, 0.9481rem + -0.1975vw, 0.8889rem);
-    --text--1: clamp(1rem, 1rem + 0vw, 1rem);
-    --text-0: clamp(1.125rem, 1.0417rem + 0.2778vw, 1.25rem);
-    --text-1: clamp(1.2656rem, 1.0677rem + 0.6597vw, 1.5625rem);
-    --text-2: clamp(1.4238rem, 1.071rem + 1.1762vw, 1.9531rem);
-    --text-3: clamp(1.6018rem, 1.0421rem + 1.8658vw, 2.4414rem);
-    --text-4: clamp(1.802rem, 0.9689rem + 2.7772vw, 3.0518rem);
     
-    --text-0: clamp(1.25rem, 1.2143rem + 0.1786vw, 1.5rem);
-    /* @link https://utopia.fyi/type/calculator?c=480,18,1.125,1200,20,1.25,4,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
+    --fluid-type: clamp(1.125rem, 0.875rem + 0.5556vw, 1.375rem);
+    /* @link https://utopia.fyi/clamp/calculator?a=720,1440,18—22 */
 }
 
 @view-transition {
@@ -32,49 +24,45 @@
 }
 
 html {
-    font-family: 'Roboto Condensed', sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 350;
     background-color: var(--base-dark);
-    color: var(--white);
     box-sizing: border-box;
     overflow-x: hidden;
 }
 
 body {
-    font-size: var(--text-0);
-    line-height: 1.5;
-    margin: 0
-}
-
-:where(h1,h2,h3,h4) {
+    margin: 0;
     font-family: 'Roboto Condensed', sans-serif;
-    line-height: 1.25;
+    font-size: var(--fluid-type);
+    font-optical-sizing: auto;
+    font-weight: 350;
+    line-height: 1.5;
+    color: var(--white);
 }
 
 :where(h2,h3,h4){
     margin-block: 1.25em 0.25em;
+    line-height: 1.25;
 }
 
 h1 {
-    font-size: var(--text-4);
+    font-size: 2.25em;
     line-height: 1.125;
     font-weight: 900;
     margin-block: 0.125em 0.25em;
 }
 
 h2 {
-    font-size: var(--text-2);
+    font-size: 1.5em;
     font-weight: 800;
 }
 
 h3 {
-    font-size: var(--text-1);
+    font-size: 1.25em;
     font-weight: 600;
 }
 
 h4 {
-    font-size: var(--text-0);
+    font-size: 1em;
     font-weight: 800;
 }
 :where(h2,h3,h4) + :is(h3,h4,ul,p) {

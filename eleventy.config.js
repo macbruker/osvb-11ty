@@ -16,14 +16,14 @@ export default function(eleventyConfig) {
 
     // Copy files to build folder
     eleventyConfig.addPassthroughCopy({ 
-        "assets/fonts" : "assets",
-        "assets/js" : "assets",
-        "assets/images/sponsor-wall.webp": "assets/images/sponsor-wall.webp",
-        "assets/images/favicon.webp": "assets/images/favicon.webp"
+        "_assets/fonts" : "assets",
+        "_assets/js" : "assets",
+        "_assets/images/sponsor-wall.webp": "assets/images/sponsor-wall.webp",
+        "_assets/images/favicon.webp": "assets/images/favicon.webp"
     });
 
     // Watch targets
-    eleventyConfig.addWatchTarget("./assets/css/*.css");
+    eleventyConfig.addWatchTarget("./_assets/css/*.css");
 
     // Plugins
     eleventyConfig.addPlugin(eleventyNavigationPlugin);
