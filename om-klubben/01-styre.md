@@ -9,6 +9,8 @@ parent:
   url: '/om-klubben/'
 ---
 
+Organisasjonsnummer: 982 548 217
+
 ## Styreleder
 Stine Schjødt-Osmo
 
@@ -64,7 +66,3 @@ Sven Andreas Nygaard, Odd Tørres Lunde, Vera Garberg og Sindre Svendby
 ### NorgesTour og lisenser
 Håkon Tveitan og Stine Schjødt-Osmo
 
-
---- 
-
-<small>Oppdatert 1. mars 2025</small>

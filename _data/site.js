@@ -28,9 +28,9 @@ export default {
             url: '/turneringer/'
         },
         {
-            title: 'Om klubben',
-            description: 'Historien, styret og kontaktpersoner',
-            url: '/om-klubben/'
+            title: 'Klubbnytt',
+            description: 'Informasjon om hva som skjer i klubben',
+            url: '/klubbnytt/'
         }
     ],
     year: new Date().getFullYear(),

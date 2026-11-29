@@ -1,9 +1,0 @@
-<nav class="menu">
-  <ul>
-    {% for item in site.menu %}
-    <li>
-      <a {{ 'aria-current=page' if page.url === item.url }} href="{{ item.url or '#' }}">{{ item.title }}</a>
-    </li>
-    {% endfor %}
-  </ul>
-</nav>

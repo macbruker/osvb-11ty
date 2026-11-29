@@ -1,7 +1,7 @@
 ---
 title: 'Kalender'
 description: 'Turneringene og arrangementene som skjer i klubben.'
-layout: calendar.njk
+layout: eventlist.njk
 permalink: '/kalender/'
 eleventyExcludeFromCollections: true
 eleventyNavigation:

@@ -1,0 +1,22 @@
+{% extends "base.njk" %}
+
+{% block content %}
+  <h1 class="title">
+    {{ title }}
+  </h1>
+
+  <div class="ingress">
+    <p>{{ description | safe }}</p>
+  </div>
+
+  {{ content | safe }}
+
+  <div class="panellist">
+  {% for sak in collections.sak | sort(false, false, "data.date") | reverse %}
+    <article class="panel">
+      <a class="" href="{{ sak.url }}">{{ sak.data.title }}</a>
+      <div class="emoji">{{ sak.data.emoji }}</div>
+    </article>
+  {% endfor %}
+  </div>
+{% endblock %}

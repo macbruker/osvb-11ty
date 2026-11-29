@@ -8,13 +8,13 @@ layout: 'base.njk'
   <div class="scroll-container">
     <div class="post-list">
       <div class="edge-spacer"></div>
-      {% for post in collections.post | sort(false, false, "data.date") | reverse %}
+      {% for sak in collections.sak | sort(false, false, "data.date") | reverse %}
         <article class="post">
-          {# <img src="{{ post.data.media }}" eleventy:widths="360" alt=""> #}
-          <a class="post__title" href="{{ post.url }}">{{ post.data.title }}</a>
-          <div class="post__emoji">{{ post.data.emoji }}</div>
+          {# <img src="{{ sak.data.media }}" eleventy:widths="360" alt=""> #}
+          <a href="{{ sak.url }}">{{ sak.data.title }}</a>
+          <div class="emoji">{{ sak.data.emoji }}</div>
           <div class="tags">
-            {% for tag in post.data.tags | exclude('post') %}
+            {% for tag in sak.data.tags | exclude('sak') %}
             <span>#{{ tag }}</span>
             {% endfor %}
           </div>

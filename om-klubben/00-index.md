@@ -19,12 +19,5 @@ Vi har som mål å legge til rette for et voksende sandvolleyballmiljø i Oslo. 
 ## Vi ser etter flere som vil bidra
 Hvor mange OSVB-ere trenger du for å organisere et stadig bedre tilbud til en stadig større klubb? Ikke vet vi, men vi vet at vi aldri kan få for mange flinke folk! Dette er [noe av det du kan bidra med](#).
 
-<!-- <article class="teaser">
-  <div>
-    <h2><a href="#">Klubben søker fler som vil bidra</a></h2>
-    <p>Hvor mange OSVB-ere trenger du for å organisere et stadig bedre tilbud til en stadig større klubb? Ikke vet vi, men vi vet at vi aldri kan få for mange flinke folk!</p>
-  </div>
-  <img src="/assets/images/good-boy.webp" alt=""> 
-</article> -->
-
 Ris, ros, spørsmål, gode og dårlige forslag kan rettes til [post@osvb.no](#). Vi kan også kontaktes på [Facebook](#).
+

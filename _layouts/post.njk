@@ -1,0 +1,38 @@
+{% extends "base.njk" %}
+
+{% block breadcrumbs %}
+  {% if parent %}
+    <div class="breadcrumbs">
+        <a href="{{ parent.url }}">{{ parent.title }}</a>
+        <span> ▸ </span>
+        <span>{{ date | dateFormat('DDDD') | capitalize }}</span>
+    </div>
+  {% endif %} 
+{% endblock %}
+
+{% block content %}
+  <h1 class="title">
+    {{ title }}
+  </h1>
+
+  {% if media %}
+  <div class="polaroid">
+    <img src="{{ media }}" eleventy:widths="360, 640" alt="">
+  </div>
+  {% endif %}
+
+  <div class="ingress">
+    <p>{{ description | safe }}</p>
+  </div>
+
+  {{ content | safe }}
+
+  {% if showTags %}
+  <div class="tags">
+    {% for tag in tags | exclude('sak') %}
+      <span>#{{ tag }}</span>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+{% endblock %}
